@@ -1,0 +1,127 @@
+{
+  "chambers": {
+    "chamber_01": {
+      "slots": {
+        "slot_01": {
+          "co2": 478,
+          "humidity": 71,
+          "light": "DARK",
+          "temperature": 30.8,
+          "timestamp": 1771606365
+        }
+      }
+    }
+  },
+  "sensor": {
+    "co2": 478,
+    "humidity": 71,
+    "light": "DARK",
+    "temperature": 30.8,
+    "timestamp": 1771606365
+  },
+  "users": {
+    "1GLaokLQ2lWEC8Kled8kL5NgKSi1": {
+      "chamberAccess": {
+        "chamber_01": true,
+        "chamber_02": true
+      },
+      "email": "sampathkumarsks12@gmail.com",
+      "name": "sampathkumar",
+      "role": "user"
+    },
+    "5ZSwPyquAVNtGYvlpEeOv7plxal2": {
+      "chamberAccess": {
+        "chamber_01": true
+      },
+      "email": "admin@mushroom.com",
+      "name": "admin name",
+      "role": "admin"
+    },
+    "M563hAXWTefHyqn3JhG7rFxdTO42": {
+      "chambers": {
+        "01": {
+          "createdAt": "2026-01-16T14:18:11.432Z",
+          "name": "01",
+          "slots": {
+            "01": {
+              "co2": 0,
+              "createdAt": "2026-01-16T14:18:19.775Z",
+              "humidity": 0,
+              "lastUpdated": "2026-01-16T14:18:19.775Z",
+              "light": 0,
+              "name": "01",
+              "temperature": 0
+            },
+            "02": {
+              "co2": 0,
+              "createdAt": "2026-01-16T15:47:34.935Z",
+              "humidity": 0,
+              "lastUpdated": "2026-01-16T15:47:34.935Z",
+              "light": 0,
+              "name": "02",
+              "temperature": 0
+            }
+          }
+        }
+      },
+      "createdAt": "2026-01-16T02:44:05.559Z",
+      "email": "konguengineeringai@gmail.com",
+      "role": "user",
+      "userName": "praveenkumar"
+    },
+    "NyplCzQvchVXqzQGn6bDNz5EX5s1": {
+      "chamberAccess": {
+        "chamber_01": false
+      },
+      "email": "user@mushroom.com",
+      "name": "user name",
+      "role": "user"
+    },
+    "OW4ii5jkR4PCNVQTuErAAuIrhRx1": {
+      "chambers": {
+        "01": {
+          "createdAt": "2026-01-19T08:39:40.665Z",
+          "name": "01",
+          "slots": {
+            "01": {
+              "co2": 0,
+              "createdAt": "2026-01-19T15:49:41.039Z",
+              "humidity": 0,
+              "lastUpdated": "2026-01-19T15:55:15.863Z",
+              "light": 0,
+              "name": "01",
+              "status": "online",
+              "temperature": 0
+            }
+          }
+        },
+        "02": {
+          "createdAt": "2026-01-19T15:49:46.450Z",
+          "name": "02",
+          "slots": {
+            "01": {
+              "co2": 0,
+              "createdAt": "2026-01-19T15:49:53.632Z",
+              "humidity": 0,
+              "lastUpdated": "2026-01-19T15:55:11.076Z",
+              "light": 0,
+              "name": "01",
+              "status": "online",
+              "temperature": 0
+            }
+          }
+        }
+      },
+      "createdAt": "2026-01-19T08:39:31.467Z",
+      "email": "raghav@gmail.com",
+      "role": "user",
+      "userName": "raghav"
+    },
+    "sL8os9KEUbXRClJiDqhoLOaVR1f2": {
+      "createdAt": "2026-01-16T15:49:45.457Z",
+      "email": "sampathkumars.23ece@Kongu.edu",
+      "role": "user",
+      "userName": "admin@mushroom.com"
+    }
+  }
+}
